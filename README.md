@@ -1,4 +1,4 @@
-[Sebastian Guo](https://github.com/SebGuo) &nbsp; / &nbsp; **UPF / 07** &nbsp; / &nbsp; Predictive analytics
+[Sebastian Guo](https://github.com/SebGuo) &nbsp; / &nbsp; **A04** &nbsp; / &nbsp; Predictive analytics
 
 # Pricing Strategy & Predictive Analytics
 
