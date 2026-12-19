@@ -1,4 +1,4 @@
-[Sebastian Guo](https://github.com/SebGuo) &nbsp; / &nbsp; **A04** &nbsp; / &nbsp; Predictive analytics
+[Sebastian Guo](https://github.com/SebGuo) &nbsp; / &nbsp; **A04** &nbsp; / &nbsp; Predictive analytics &nbsp; / &nbsp; [Case study](https://sebguo.github.io/cases/a04/) · [Portfolio](https://sebguo.github.io/)
 
 # Pricing Strategy & Predictive Analytics
 
