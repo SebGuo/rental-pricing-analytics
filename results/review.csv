@@ -1,0 +1,91 @@
+lens,room,stay,size,label,n,threshold,above,below,flags,rate,mean_posted,mean_reference,log_rmse,status
+Geography,All,All,All,Other neighbourhoods,984,20,222,254,476,48.37,137.83,128.48,0.36541,Pooled
+Geography,All,All,All,la Dreta de l'Eixample,627,20,150,120,270,43.06,246.66,231.63,0.3665,Review
+Geography,All,All,All,el Raval,354,20,77,91,168,47.46,144.41,119.44,0.4783,Review
+Geography,All,All,All,"Sant Pere, Santa Caterina i la Ribera",317,20,71,77,148,46.69,150.15,141.68,0.35122,Review
+Geography,All,All,All,el Barri Gòtic,300,20,77,70,147,49.0,164.58,134.71,0.48528,Review
+Geography,All,All,All,la Sagrada Família,283,20,73,63,136,48.06,171.86,158.11,0.35322,Review
+Geography,All,All,All,la Vila de Gràcia,310,20,66,70,136,43.87,163.45,155.29,0.33793,Review
+Geography,All,All,All,Sant Antoni,254,20,64,48,112,44.09,191.85,174.16,0.39696,Review
+Geography,All,All,All,el Poble Sec,211,20,44,59,103,48.82,235.54,154.66,0.49493,Review
+Geography,All,All,All,l'Antiga Esquerra de l'Eixample,254,20,52,48,100,39.37,191.73,179.99,0.33801,Review
+Geography,All,All,All,la Nova Esquerra de l'Eixample,227,20,45,44,89,39.21,246.98,238.6,0.30312,Review
+Geography,All,All,All,el Poblenou,126,20,24,32,56,44.44,283.67,161.79,0.57185,Review
+Geography,All,All,All,Sant Gervasi - Galvany,142,20,35,20,55,38.73,142.3,137.21,0.27502,Review
+Geography,All,All,All,la Barceloneta,109,20,28,26,54,49.54,107.28,99.69,0.34729,Review
+Geography,All,All,All,el Fort Pienc,126,20,25,27,52,41.27,164.52,159.02,0.2898,Review
+Geography,All,All,All,Sants,91,20,22,27,49,53.85,162.9,148.75,0.41382,Review
+Geography,All,All,All,el Camp de l'Arpa del Clot,81,20,19,21,40,49.38,218.67,185.53,0.39348,Review
+Geography,All,All,All,Other neighbourhoods,984,30,150,133,283,28.76,137.83,128.48,0.36541,Pooled
+Geography,All,All,All,la Dreta de l'Eixample,627,30,100,63,163,26.0,246.66,231.63,0.3665,Review
+Geography,All,All,All,el Raval,354,30,55,55,110,31.07,144.41,119.44,0.4783,Review
+Geography,All,All,All,el Barri Gòtic,300,30,55,46,101,33.67,164.58,134.71,0.48528,Review
+Geography,All,All,All,"Sant Pere, Santa Caterina i la Ribera",317,30,52,43,95,29.97,150.15,141.68,0.35122,Review
+Geography,All,All,All,la Sagrada Família,283,30,46,43,89,31.45,171.86,158.11,0.35322,Review
+Geography,All,All,All,la Vila de Gràcia,310,30,48,36,84,27.1,163.45,155.29,0.33793,Review
+Geography,All,All,All,Sant Antoni,254,30,43,31,74,29.13,191.85,174.16,0.39696,Review
+Geography,All,All,All,el Poble Sec,211,30,34,29,63,29.86,235.54,154.66,0.49493,Review
+Geography,All,All,All,l'Antiga Esquerra de l'Eixample,254,30,35,23,58,22.83,191.73,179.99,0.33801,Review
+Geography,All,All,All,la Nova Esquerra de l'Eixample,227,30,27,20,47,20.7,246.98,238.6,0.30312,Review
+Geography,All,All,All,el Poblenou,126,30,21,22,43,34.13,283.67,161.79,0.57185,Review
+Geography,All,All,All,Sant Gervasi - Galvany,142,30,27,9,36,25.35,142.3,137.21,0.27502,Review
+Geography,All,All,All,la Barceloneta,109,30,18,18,36,33.03,107.28,99.69,0.34729,Review
+Geography,All,All,All,el Fort Pienc,126,30,19,12,31,24.6,164.52,159.02,0.2898,Review
+Geography,All,All,All,Sants,91,30,18,12,30,32.97,162.9,148.75,0.41382,Review
+Geography,All,All,All,el Camp de l'Arpa del Clot,81,30,16,13,29,35.8,218.67,185.53,0.39348,Review
+Geography,All,All,All,Other neighbourhoods,984,50,92,34,126,12.8,137.83,128.48,0.36541,Pooled
+Geography,All,All,All,la Dreta de l'Eixample,627,50,54,16,70,11.16,246.66,231.63,0.3665,Review
+Geography,All,All,All,el Barri Gòtic,300,50,37,13,50,16.67,164.58,134.71,0.48528,Review
+Geography,All,All,All,el Raval,354,50,35,10,45,12.71,144.41,119.44,0.4783,Review
+Geography,All,All,All,"Sant Pere, Santa Caterina i la Ribera",317,50,34,8,42,13.25,150.15,141.68,0.35122,Review
+Geography,All,All,All,Sant Antoni,254,50,22,8,30,11.81,191.85,174.16,0.39696,Review
+Geography,All,All,All,l'Antiga Esquerra de l'Eixample,254,50,22,7,29,11.42,191.73,179.99,0.33801,Review
+Geography,All,All,All,la Sagrada Família,283,50,24,5,29,10.25,171.86,158.11,0.35322,Review
+Geography,All,All,All,la Vila de Gràcia,310,50,24,5,29,9.35,163.45,155.29,0.33793,Review
+Geography,All,All,All,el Poble Sec,211,50,19,6,25,11.85,235.54,154.66,0.49493,Review
+Geography,All,All,All,el Poblenou,126,50,18,5,23,18.25,283.67,161.79,0.57185,Review
+Geography,All,All,All,la Nova Esquerra de l'Eixample,227,50,15,4,19,8.37,246.98,238.6,0.30312,Review
+Geography,All,All,All,Sants,91,50,14,1,15,16.48,162.9,148.75,0.41382,Review
+Geography,All,All,All,Sant Gervasi - Galvany,142,50,12,1,13,9.15,142.3,137.21,0.27502,Review
+Geography,All,All,All,la Barceloneta,109,50,9,3,12,11.01,107.28,99.69,0.34729,Review
+Geography,All,All,All,el Camp de l'Arpa del Clot,81,50,6,3,9,11.11,218.67,185.53,0.39348,Review
+Geography,All,All,All,el Fort Pienc,126,50,5,1,6,4.76,164.52,159.02,0.2898,Review
+Product,Entire home/apt,1–27 nights,5+,Entire home/apt · 1–27 nights · 5+,973,20,223,192,415,42.65,357.46,312.25,0.37198,Review
+Product,Entire home/apt,1–27 nights,3–4,Entire home/apt · 1–27 nights · 3–4,830,20,179,170,349,42.05,207.02,197.32,0.34692,Review
+Product,Private room,28+ nights,1–2,Private room · 28+ nights · 1–2,686,20,153,185,338,49.27,53.81,49.91,0.40127,Review
+Product,Private room,1–27 nights,1–2,Private room · 1–27 nights · 1–2,658,20,150,146,296,44.98,116.78,100.34,0.35862,Review
+Product,Entire home/apt,28+ nights,3–4,Entire home/apt · 28+ nights · 3–4,550,20,112,129,241,43.82,127.8,112.67,0.38627,Review
+Product,Entire home/apt,28+ nights,1–2,Entire home/apt · 28+ nights · 1–2,395,20,95,103,198,50.13,87.92,78.15,0.40408,Review
+Product,Entire home/apt,28+ nights,5+,Entire home/apt · 28+ nights · 5+,265,20,55,64,119,44.91,160.07,148.3,0.36309,Review
+Product,Entire home/apt,1–27 nights,1–2,Entire home/apt · 1–27 nights · 1–2,234,20,64,53,117,50.0,209.18,167.43,0.4712,Review
+Product,Private room,1–27 nights,3–4,Private room · 1–27 nights · 3–4,109,20,36,19,55,50.46,160.65,147.91,0.3222,Review
+Product,Other,All,All,Other · All · All,50,20,12,20,32,64.0,181.84,168.85,0.82101,Pooled
+Product,Private room,28+ nights,3–4,Private room · 28+ nights · 3–4,26,20,7,10,17,65.38,79.35,71.33,0.51043,Small sample
+Product,Private room,1–27 nights,5+,Private room · 1–27 nights · 5+,11,20,6,1,7,63.64,202.64,165.84,0.31648,Small sample
+Product,Private room,28+ nights,5+,Private room · 28+ nights · 5+,9,20,2,5,7,77.78,123.33,91.59,0.84866,Small sample
+Product,Entire home/apt,1–27 nights,5+,Entire home/apt · 1–27 nights · 5+,973,30,141,98,239,24.56,357.46,312.25,0.37198,Review
+Product,Private room,28+ nights,1–2,Private room · 28+ nights · 1–2,686,30,110,101,211,30.76,53.81,49.91,0.40127,Review
+Product,Entire home/apt,1–27 nights,3–4,Entire home/apt · 1–27 nights · 3–4,830,30,122,87,209,25.18,207.02,197.32,0.34692,Review
+Product,Private room,1–27 nights,1–2,Private room · 1–27 nights · 1–2,658,30,101,84,185,28.12,116.78,100.34,0.35862,Review
+Product,Entire home/apt,28+ nights,3–4,Entire home/apt · 28+ nights · 3–4,550,30,84,71,155,28.18,127.8,112.67,0.38627,Review
+Product,Entire home/apt,28+ nights,1–2,Entire home/apt · 28+ nights · 1–2,395,30,79,56,135,34.18,87.92,78.15,0.40408,Review
+Product,Entire home/apt,28+ nights,5+,Entire home/apt · 28+ nights · 5+,265,30,44,35,79,29.81,160.07,148.3,0.36309,Review
+Product,Entire home/apt,1–27 nights,1–2,Entire home/apt · 1–27 nights · 1–2,234,30,41,35,76,32.48,209.18,167.43,0.4712,Review
+Product,Private room,1–27 nights,3–4,Private room · 1–27 nights · 3–4,109,30,22,15,37,33.94,160.65,147.91,0.3222,Review
+Product,Other,All,All,Other · All · All,50,30,8,16,24,48.0,181.84,168.85,0.82101,Pooled
+Product,Private room,28+ nights,3–4,Private room · 28+ nights · 3–4,26,30,5,7,12,46.15,79.35,71.33,0.51043,Small sample
+Product,Private room,1–27 nights,5+,Private room · 1–27 nights · 5+,11,30,5,1,6,54.55,202.64,165.84,0.31648,Small sample
+Product,Private room,28+ nights,5+,Private room · 28+ nights · 5+,9,30,2,2,4,44.44,123.33,91.59,0.84866,Small sample
+Product,Private room,28+ nights,1–2,Private room · 28+ nights · 1–2,686,50,73,24,97,14.14,53.81,49.91,0.40127,Review
+Product,Entire home/apt,1–27 nights,5+,Entire home/apt · 1–27 nights · 5+,973,50,70,22,92,9.46,357.46,312.25,0.37198,Review
+Product,Entire home/apt,1–27 nights,3–4,Entire home/apt · 1–27 nights · 3–4,830,50,65,26,91,10.96,207.02,197.32,0.34692,Review
+Product,Private room,1–27 nights,1–2,Private room · 1–27 nights · 1–2,658,50,61,16,77,11.7,116.78,100.34,0.35862,Review
+Product,Entire home/apt,28+ nights,1–2,Entire home/apt · 28+ nights · 1–2,395,50,47,10,57,14.43,87.92,78.15,0.40408,Review
+Product,Entire home/apt,28+ nights,3–4,Entire home/apt · 28+ nights · 3–4,550,50,50,2,52,9.45,127.8,112.67,0.38627,Review
+Product,Entire home/apt,1–27 nights,1–2,Entire home/apt · 1–27 nights · 1–2,234,50,26,12,38,16.24,209.18,167.43,0.4712,Review
+Product,Entire home/apt,28+ nights,5+,Entire home/apt · 28+ nights · 5+,265,50,26,4,30,11.32,160.07,148.3,0.36309,Review
+Product,Other,All,All,Other · All · All,50,50,7,8,15,30.0,181.84,168.85,0.82101,Pooled
+Product,Private room,1–27 nights,3–4,Private room · 1–27 nights · 3–4,109,50,8,3,11,10.09,160.65,147.91,0.3222,Review
+Product,Private room,28+ nights,3–4,Private room · 28+ nights · 3–4,26,50,4,1,5,19.23,79.35,71.33,0.51043,Small sample
+Product,Private room,28+ nights,5+,Private room · 28+ nights · 5+,9,50,2,2,4,44.44,123.33,91.59,0.84866,Small sample
+Product,Private room,1–27 nights,5+,Private room · 1–27 nights · 5+,11,50,3,0,3,27.27,202.64,165.84,0.31648,Small sample

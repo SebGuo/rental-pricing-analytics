@@ -1,0 +1,21 @@
+design,model,fold,rows,rmse
+Random listings,Log mean,1,960,0.801949134
+Random listings,XGBoost,1,960,0.407041654
+Random listings,Log mean,2,959,0.809420507
+Random listings,XGBoost,2,959,0.360711972
+Random listings,Log mean,3,959,0.824728342
+Random listings,XGBoost,3,959,0.431784212
+Random listings,Log mean,4,959,0.781981255
+Random listings,XGBoost,4,959,0.379185906
+Random listings,Log mean,5,959,0.822700010
+Random listings,XGBoost,5,959,0.356559099
+Unseen neighbourhoods,Log mean,1,960,0.856341441
+Unseen neighbourhoods,XGBoost,1,960,0.380388674
+Unseen neighbourhoods,Log mean,2,959,0.885534935
+Unseen neighbourhoods,XGBoost,2,959,0.456228100
+Unseen neighbourhoods,Log mean,3,959,0.733733426
+Unseen neighbourhoods,XGBoost,3,959,0.359417677
+Unseen neighbourhoods,Log mean,4,959,0.753924790
+Unseen neighbourhoods,XGBoost,4,959,0.414025114
+Unseen neighbourhoods,Log mean,5,959,0.822271225
+Unseen neighbourhoods,XGBoost,5,959,0.426219252

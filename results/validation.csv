@@ -1,0 +1,5 @@
+design,model,folds,observations,mean_fold_rmse,min_fold,max_fold,reduction_pct
+Random listings,Log mean,5,4796,0.808156,0.781981,0.824728,0.0
+Random listings,XGBoost,5,4796,0.387057,0.356559,0.431784,52.11
+Unseen neighbourhoods,Log mean,5,4796,0.810361,0.733733,0.885535,0.0
+Unseen neighbourhoods,XGBoost,5,4796,0.407256,0.359418,0.456228,49.74
